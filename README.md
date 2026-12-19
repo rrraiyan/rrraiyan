@@ -16,10 +16,11 @@ Portfolio: [rrraiyan.github.io](https://rrraiyan.github.io)
 | [Avatar: Fire and Ash forecast](https://github.com/rrraiyan/Avatar-Fire-and-Ash-Prediction) | First-week US box office forecast, made before release. Scraped 12,000+ films, tested eleven models, and sized the Avatar effect on The Way of Water. Python, EBM. | $181.7M forecast vs $153.8M actual, 18% high |
 | [Canadian smartphone demand](https://github.com/rrraiyan/Canadian-Smartphone-Demand-Forecasting-for-2026) · [live](https://canadian-smartphone-demand-forecasting-for-2026-gbq7kezxhapaad.streamlit.app/) | Monthly 2026 demand forecast for Apple, Samsung, Google, and Motorola in Canada. Eight model families compete for each brand on unseen months, and the dashboard turns the forecast into safety stock. Python, Streamlit. | Average error of 15 to 20% on unseen months |
 | [TripMate](https://github.com/rrraiyan/tripmate-agent) · [live](https://tripmate-agent.onrender.com/) | AI travel agent that plans trips with live flights, hotels and weather, and checks visa rules three ways before planning anything. Team project. Node.js, LangChain, React. | Live on the web and Telegram |
+| Video pipeline (in development, code link coming) | Researches a topic, writes and narrates the script, and renders a long video plus 3 to 5 vertical reels. Every claim is audited against its sources before rendering. Topics, videos and viewer replies are approved from a web dashboard, and the pipeline learns from each decision. Team project. Python, LLM APIs, FFmpeg, Cloudflare Workers. | In development |
 | [Prophet vs N-HiTS](https://github.com/rrraiyan/Prophet-N-HITS-Comparative-Analysis) | Facebook's Prophet against N-HiTS, a deep-learning model, on Adobe's share price in 2019. Python, darts. | Errors compared at six horizons, 7 to 250 days, against a naive baseline |
 
-Also co-founded [Parrot](https://parrot2.vercel.app/), an AI coach for mock interviews and IELTS speaking, and built [GRE Practice Centre](https://prans-code.github.io/gre-practice-centre/), a free adaptive GRE practice site, as a team project.
+Also co-founded [Parrot](https://tota.fly/) ([project code](https://github.com/Jubaid248/parrot)), an AI coach for mock interviews and IELTS speaking, and built [GRE Practice Centre](https://prans-code.github.io/gre-practice-centre/), a free adaptive GRE practice site, as a team project.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/raiyan-rahman-r) · raiyanrazirahman@gmail.com
+[LinkedIn](https://www.linkedin.com/in/raiyan-rahman-r) · [CV](https://rrraiyan.github.io/Raiyan_Razi_Rahman_CV.pdf) · raiyanrazirahman@gmail.com
