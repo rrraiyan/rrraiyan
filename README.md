@@ -19,7 +19,7 @@ Portfolio: [rrraiyan.github.io](https://rrraiyan.github.io)
 | Video pipeline (in development, code link coming) | Researches a topic, writes and narrates the script, and renders a long video plus 3 to 5 vertical reels. Every claim is audited against its sources before rendering. Topics, videos and viewer replies are approved from a web dashboard, and the pipeline learns from each decision. Team project. Python, LLM APIs, FFmpeg, Cloudflare Workers. | In development |
 | [Prophet vs N-HiTS](https://github.com/rrraiyan/Prophet-N-HITS-Comparative-Analysis) | Facebook's Prophet against N-HiTS, a deep-learning model, on Adobe's share price in 2019. Python, darts. | N-HiTS up to 55% more accurate than Prophet from 60 to 250 days |
 
-Also co-founded [Parrot](https://tota.fly/) ([project code](https://github.com/Jubaid248/parrot)), an AI coach for mock interviews and IELTS speaking, and built [GRE Practice Centre](https://prans-code.github.io/gre-practice-centre/), a free adaptive GRE practice site, as a team project.
+Also co-founded [Tota](https://tota.fly/), an AI coach for mock interviews and IELTS speaking, and built [GRE Practice Centre](https://prans-code.github.io/gre-practice-centre/), a free adaptive GRE practice site, as a team project.
 
 ## Contact
 
