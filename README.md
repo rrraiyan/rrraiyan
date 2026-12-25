@@ -71,7 +71,7 @@ Which forecasting model should you trust, and for how far ahead? On Adobe's shar
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://rrraiyan.github.io/Excelerator/?example"><img src="assets/excelerator.png" width="100%" alt="Excelerator results page for an example café workbook, with profit for the year and three things worth checking"></a>
+<a href="https://rrraiyan.github.io/Excelerator/?example"><img src="assets/excelerator.png" width="100%" alt="Excelerator map of an example café workbook, tracing profit for the year back to the sales and costs it is made of"></a>
 <h3>Excelerator</h3>
 Explains a messy spreadsheet in plain words. Click any number to see what it is made of and what it moves, follow it across an interactive map, or change an input and watch the results update. It flags risky cells, and the file never leaves your browser.
 <br><br>
