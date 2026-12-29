@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" width="100%" alt="Raiyan Razi Rahman. Finance, data, AI and strategy. Data and AI, built around business decisions. See how each project is built, test the models, and use them for your next decision.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Raiyan Razi Rahman. Finance, data, AI and strategy. Data and AI, built around business decisions. See how each project is built, test the models, and use them for your next decision.">
 </picture>
 
 Finance graduate from IBA, University of Dhaka, with a minor in data analytics. I build AI agents and forecasting models that help people decide which tenders to bid on, how much stock to order and which spreadsheet numbers to trust. Most of them run live, so you can try them in your browser.
